@@ -4,6 +4,7 @@
 
 **Tell a good wine from an ordinary one using its lab measurements.**
 
+[![Tests](https://github.com/ssivitskii/wine-quality-classifier/actions/workflows/tests.yml/badge.svg)](https://github.com/ssivitskii/wine-quality-classifier/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E?logo=scikitlearn&logoColor=white)
 ![Test ROC AUC](https://img.shields.io/badge/test%20ROC%20AUC-0.874-6C5CE7)
@@ -118,7 +119,7 @@ python -m pytest
 ```
 
 The tests check data loading, model quality, predictions for two wines from the dataset, input
-validation and the CLI end to end.
+validation and the CLI end to end. They also run on every push via GitHub Actions on Python 3.11–3.13.
 
 ## 📁 Project structure
 
