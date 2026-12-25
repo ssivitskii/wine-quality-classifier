@@ -8,6 +8,7 @@
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E?logo=scikitlearn&logoColor=white)
 ![Test ROC AUC](https://img.shields.io/badge/test%20ROC%20AUC-0.874-6C5CE7)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 <img src="docs/overview.png" alt="Distribution of quality scores with the good-wine threshold, and the test set confusion matrix" width="860">
@@ -136,5 +137,11 @@ wine-quality-classifier/
 ├── docs/
 │   └── overview.png
 ├── requirements.txt
-└── requirements-dev.txt
+├── requirements-dev.txt
+└── LICENSE
 ```
+
+## 📄 License
+
+The code is released under the [MIT License](LICENSE). The data in `data/` keeps its own
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license; see [Data](#-data) for attribution.
